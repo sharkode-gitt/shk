@@ -48,7 +48,6 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 | Programa | Tag | Requisitos principais | Valor | Link |
 |---|---|---|---|---|
 | AWS Activate Founders | [PJ] | self-funded, pré-Série B, ≤10 anos, **conta no plano Paid** (o Free não recebe Activate), e-mail corporativo | **US$1.000, alguns selecionados até US$5.000**; cobre Claude no Bedrock | aws.amazon.com/startups/credits ✅ |
-| Kiro Startup Credits (AWS, novo) | [PJ] | sem créditos Activate em uso; e-mail no domínio; estágio máximo Série A ou B (fontes divergem) | até 1 ano de Kiro Pro+ para 2, 10 ou 30 usuários | kiro.dev/startups 🔎 |
 | Google for Startups Cloud: Start | [PJ] | ≤2 anos, MVP, plano de captar | US$2.000 | cloud.google.com/startup/apply ✅ |
 | Grok for Startups (xAI) | [PJ] | **aplicação direta** (há também trilha via VC); e-mail corporativo; valor depende de captação, receita e gasto com IA | ~6 meses de uso; 20% na aprovação, créditos expiram em 6 meses | x.ai/startups/apply 🔎 |
 | NVIDIA Inception | [PJ] | empresa constituída, <10 anos, site, usa tecnologia NVIDIA; **exclui consultorias** | sem crédito próprio fixo; acesso a parceiros (ex.: Lambda US$1.000) | nvidia.com/en-us/startups ✅ |
@@ -75,6 +74,7 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 - **Codex for Students / ChatGPT Back to School:** só EUA/Canadá; o segundo encerrou em 31/10/2026 ✅.
 - **xAI:** não há mais crédito grátis mensal; a documentação de cobrança só fala em pré-pago ✅.
 - **Vercel AI Accelerator:** coorte 2026 encerrada ✅.
+- **Kiro Startup Credits (AWS):** inscrições foram de 07/04 a 31/07/2026, já fechado.
 - **Vercel Open Source Program:** inscrições fechadas; o valor era US$3.600 ao longo de 3 anos ✅.
 
 ## 5. Pegadinhas

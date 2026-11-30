@@ -22,13 +22,24 @@ Muitos sites estavam bloqueados na rede da pesquisa, então quase tudo é 🔎. 
 | 2027 (a anunciar) | Tecnova IV: nenhum estado abriu edital ainda (RN anunciou mais de R$8 mi para 2027) | PJ |
 | 1º sem. 2027 | Oracle ONE "AI For Tech" (formação grátis, 6 meses): pré-inscrição aberta ✅ | Estudante 18+ |
 
+### Black Friday 2026 (acaba em dias)
+
+| Até | Oferta | Desconto | Link | Conf. |
+|---|---|---|---|---|
+| 01/12, 05h (Brasília) | **Framer** (sites) | 50% off no 1º ano do Pro anual + 2.000 créditos de agente; código BLACKFRIDAY26 | framer.com/black-friday | 🔎 |
+| 02/12, 01h59 (Brasília) | **ElevenLabs** | Creator anual US$99 no 1º ano (−55%); Pro anual −55% | elevenlabs.io/black-friday-promo | 🔎 |
+| 02/12 | **JetBrains** | 40% off em assinatura anual nova (código BF2026); para estudante já é grátis | blog.jetbrains.com | 🔎 |
+| 07/12 | Synthesia | Pro a US$19 no 1º mês | synthesia.io | ⚠️ |
+
+Sem promoção confirmada: Cursor, Notion, Lovable, Replit, n8n, Make, Zapier, Claude, ChatGPT, Supabase.
+
 ---
 
 ## 1. Estudante: ferramentas de IA
 
 | Programa | O que ganha | Valor | Requisito | Brasil? | Link | Conf. |
 |---|---|---|---|---|---|---|
-| **Google AI Plus** | Gemini com limites 2x, 400 GB | 12 meses grátis; resgate até **31/12/2026**; depois renova sozinho a R$24,99/mês. Desde 22/09/2026 inclui fila prioritária de GPU no Colab | 18+, SheerID, cartão | Sim | one.google.com/ai-student | 🔎 |
+| **Google AI Plus** | Gemini com limites 2x, 400 GB | 12 meses grátis; resgate até **31/12/2026**; depois renova sozinho (R$24,99 ou R$49,99/mês; fontes divergem). Desde 22/09/2026 inclui fila prioritária de GPU no Colab | 18+, SheerID, cartão | Sim | one.google.com/ai-student | 🔎 |
 | **Google AI Pro + YouTube Premium** (estudante) | AI Pro + YouTube Premium + 5 TB | **R$35,99/mês** (70–75% off) por até 4 anos, revalidando todo ano | SheerID | Sim | blog.youtube (back to school 2026) | 🔎 |
 | **GitHub Student Developer Pack** | GitHub Pro + ~75 parceiros (abaixo) | grátis, verificação vale ~2 anos | e-mail acadêmico ou comprovante | Sim | education.github.com/pack | ✅ |
 | ↳ **Copilot Student** | autocomplete ilimitado, chat, agente, 200 créditos de IA/mês (modo Auto, sem escolher Claude/GPT) | grátis | Pack, "available to verified students" | Sim | education.github.com/pack | ✅ |
@@ -110,7 +121,6 @@ de IA no Brasil com data confirmada até fevereiro. (O Cosmo Hacks é só para e
 | **ElevenLabs** | Startup Grants | **33M caracteres/12 meses (>US$5.500)** | <25 funcionários, qualquer país; logo + link no site por 12 meses | elevenlabs.io/startup-grants | 🔎 |
 | **Baseten** | Startup Program | até US$25k + US$2,5k (6 meses) | IA no centro do produto, cliente novo | baseten.co/startup-program | 🔎 |
 | **Deepgram** | Startup Program | a partir de US$1k (até US$100k), expira em 12 meses | captou <US$10M | deepgram.com/startup-program | 🔎 |
-| **RunPod** | Startup Starter | US$1k em GPU (1 ano) | captou <US$1M; seletivo (agregadores dizem que exige VC ⚠️) | runpod.io/startup-credits | 🔎 |
 | **OpenRouter** | for Startups (novo) | US$3k–5k + taxa zerada por 12 meses | produto "AI-native", site + e-mail corporativo, gasto <US$500 no OpenRouter | openrouter.ai/startups | 🔎 |
 | **Zoom** | AI Launchpad (novo, 10/11/2026) | US$5k / US$50k / até US$150k em APIs de voz e IA conversacional | produto com voz/IA conversacional no centro; seleção contínua | zoom.ai/ai-launchpad | 🔎 |
 | **LiveKit** | Startups (novo) | US$6k em LiveKit Cloud + inferência | cliente novo, produto de voz ou vídeo | livekit.com/startups | 🔎 |
@@ -121,9 +131,9 @@ de IA no Brasil com data confirmada até fevereiro. (O Cosmo Hacks é só para e
 ### Só com investidor ou aceleradora (pular por enquanto)
 
 Together AI (até US$50k), Modal for Startups, Perplexity for Startups (US$5k), fal.ai (Brasil fora da região),
-Fireworks, Anyscale, RunPod Venture.
+Fireworks, Anyscale, RunPod (Starter e Venture; listas de terceiros dizem que o Starter também exige VC ⚠️).
 
-**Encerrados em 2026:** GitHub Models (30/07), Hugging Face free inference e HF for Startups,
+**Encerrados em 2026:** GitHub Models (30/07), HF for Startups (o crédito grátis de inferência caiu para US$0,10/mês),
 SambaNova US$5 sem cartão, Fireworks US$1, Cerebras free tier (virou trial de US$5 com cartão),
 Groq for Startups ⚠️, Mistralship, Replicate for Startups ⚠️, Together free trial.
 
@@ -139,7 +149,7 @@ A tabela está ordenada pela chance real de uma empresa de 2022 que presta servi
 | **Oracle** | OCI Always Free | VM ARM + Autonomous DB grátis para sempre (+ trial de US$300 por 30 dias) | 2 OCPU + 12 GB (bom para hospedar o n8n) | **cartão de crédito** (sem pré-pago ou virtual) | oracle.com/cloud/free | ✅ |
 | **IBM** | IBM for Startups, tier Builder | créditos IBM Cloud | US$1.000/mês por 12 meses (US$12k) ou US$3k/mês por 6 meses | <5 anos, <US$1M de receita, nunca ter tido crédito IBM nem ser cliente pago; não achei exclusão de agências. **A empresa completa 5 anos em 2027: peça logo** | developer.ibm.com/startups | 🔎 |
 | **Oracle** | Startup Growth Engine (lançado em SP em 23/06/2026) | créditos OCI (3 a 12 meses) + engenharia + OPN | **US$5k–100k** | **não exige investidor**; empresa de tecnologia/software/IA com **produto validado e clientes**; **sem relação comercial ativa com OCI** (não está claro se conta Always Free conta) | oracle.com/br/artificial-intelligence/startup-growth-engine | ✅ |
-| **Scaleway** | Startup Program | créditos de nuvem com GPU | Founders €1.000 por 1 ano; Early Stage até €3.600 (6 meses, consumo mínimo de €500/mês) | <5 anos, <50 pessoas; ⚠️ pode aceitar só empresas da UE | scaleway.com/en/startup-program | 🔎/⚠️ |
+| **Scaleway** | Startup Program | créditos de nuvem com GPU | Founders €1.000 por 1 ano; Early Stage até €3.600 (6 meses, consumo mínimo de €500/mês) | <5 anos, <50 pessoas; ⚠️ comparativos dizem que exige empresa registrada na UE (a página oficial não cita país) | scaleway.com/en/startup-program | 🔎/⚠️ |
 | **OVHcloud** | Startup Program, tier Start | vouchers de nuvem | €10k, 12 meses | PoC/MVP técnico | startup.ovhcloud.com | 🔎 |
 | **n8n** | Startup Plan | plano Business self-hosted | 50% off (~€333/mês no anual), renovável | <20 funcionários, <€5M; **confira a licença se for hospedar para clientes** | n8n.io/pricing/startup-plan | 🔎 |
 | **Notion** | for Startups | plano **Business** com IA | 3 meses (1 mês se a equipe não puder ser verificada) | site + e-mail no domínio, cliente novo, não pagante | notion.com/help/notion-for-startups | 🔎 |
