@@ -1,4 +1,4 @@
-# Programas de créditos de IA e nuvem (atualizado em 23/11/2026)
+# Programas de créditos de IA e nuvem (atualizado em 30/11/2026)
 
 > Para todos os outros benefícios (ferramentas para estudante, outros provedores de IA, SaaS e programas brasileiros), veja [varredura-completa.md](varredura-completa.md).
 
@@ -31,7 +31,7 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 | Líder de comunidade que usa Claude | Claude Community Ambassadors | créditos mensais de API (valor não publicado) | claude.com/community/ambassadors ✅ |
 | Pesquisador (qualquer um) | Anthropic AI for Science | **até US$50k em API por projeto** | anthropic.com/news/expanding-support-for-scientists ✅ |
 | Pesquisador | OpenAI Researcher Access | até US$1.000 em API / 12 meses; **próxima rodada de análise em dezembro** | openai.com/form/researcher-access-program ✅ |
-| Pesquisador acadêmico | **ChatGPT for Academic Researchers** (novo) | ChatGPT Plus grátis para o pesquisador + 2 colaboradores; 50 mil bolsas, **por ordem de chegada, abriu em 23/11/2026**; não inclui API | chatgpt.com/academic-researchers/apply ✅ |
+| Pesquisador acadêmico | **ChatGPT for Academic Researchers** (novo) | ChatGPT Plus grátis por até 12 meses para o pesquisador + 2 colaboradores; 50 mil bolsas, **por ordem de chegada, aberto desde 23/11/2026**; não inclui API | chatgpt.com/academic-researchers/apply ✅ |
 | PI (líder de grupo de pesquisa) | Claude Team for Scientists | assento Standard grátis por 12 meses | claude.com/programs/team-plan-for-scientists ✅ |
 | Professor/pesquisador | Google Cloud for Education | US$100/professor, US$50/aluno; pesquisa US$5k | cloud.google.com/edu ✅ |
 | Estudante | Azure for Students | US$100 / 12 meses, **sem cartão** | azure.microsoft.com/free/students ✅ |
@@ -51,7 +51,7 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 | Google for Startups Cloud: Start | [PJ] | ≤2 anos, MVP, plano de captar | US$2.000 | cloud.google.com/startup/apply ✅ |
 | Grok for Startups (xAI) | [PJ] | **aplicação direta** (há também trilha via VC); e-mail corporativo; valor depende de captação, receita e gasto com IA | ~6 meses de uso; 20% na aprovação, créditos expiram em 6 meses | x.ai/startups/apply 🔎 |
 | NVIDIA Inception | [PJ] | empresa constituída, <10 anos, site, usa tecnologia NVIDIA; **exclui consultorias** | sem crédito próprio fixo; acesso a parceiros (ex.: Lambda US$1.000) | nvidia.com/en-us/startups ✅ |
-| Microsoft for Startups | [PJ] | empresa privada com fins lucrativos; **exclui consultorias e agências** ✅ | US$200 iniciais (doc de 20/11) ou US$1.000 (outra página) ⚠️; até US$5k com verificação; não cobre Claude | learn.microsoft.com/en-us/startups ✅ |
+| Microsoft for Startups | [PJ] | empresa privada com fins lucrativos; **exclui consultorias e agências** ✅ | US$200 sem código de investidor (pede LinkedIn e cartão) / US$1.000 com código; até US$150k ao longo do tempo; não cobre Claude | learn.microsoft.com/en-us/startups ✅ |
 | Programas AWS regionais (RJ / RS / Startup Inception) | [PJ] | editais locais + Activate | RJ até R$25,5 mil; RS até US$5 mil | editais municipais/estaduais ⚠️ |
 
 ## 3. Com investidor ou aceleradora parceira
@@ -84,12 +84,11 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 - **Google Cloud trial:** para contas criadas desde 16/11/2026, **não serve para IA** ✅.
 - **Vercel AI Gateway grátis:** não inclui Claude ✅.
 - **Créditos de assinante (Claude Max/ChatGPT Pro):** são para a API, **não** para Claude Code ou Codex.
-- **Nível grátis do Gemini:** seus dados podem ser usados para treinar; não envie nada sensível.
+- **Nível grátis do Gemini:** seus dados podem ser usados para treinar; não envie nada sensível. O preço **pago** do Gemini 3.6 Flash dobra em 01/01/2027 (US$0,75 → US$1,50 por milhão de tokens de entrada) 🔎.
 - Nunca cadastre cartão "só para testar" sem configurar **alerta de orçamento** na conta. O plano Paid da AWS aceita limite de gasto a partir de US$20.
 
 ## Pendências de verificação
 
 - Se o crédito do AWS Free Tier paga Claude no Bedrock.
-- Valor inicial do Microsoft for Startups (US$200 ou US$1.000).
 - Se o crédito do Azure free cobre Azure OpenAI (provável, sem texto explícito).
 - v0 Free, Gemini API free tier e Google Developer Program (domínios bloqueados na pesquisa).
