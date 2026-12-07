@@ -28,13 +28,15 @@ Muitos sites estavam bloqueados na rede da pesquisa, então quase tudo é 🔎. 
 
 Encerrada (Framer 01/12, ElevenLabs e JetBrains 02/12, Synthesia 07/12).
 
+**Fique de olho:** em 2025, o Google One/AI Pro teve 50% off no 1º ano do plano anual a partir de ~23/12. Ainda não foi anunciado para 2026 ⚠️.
+
 ---
 
 ## 1. Estudante: ferramentas de IA
 
 | Programa | O que ganha | Valor | Requisito | Brasil? | Link | Conf. |
 |---|---|---|---|---|---|---|
-| **Google AI Plus** | Gemini com limites 2x, 400 GB | 12 meses grátis; resgate até **31/12/2026**; depois renova sozinho (R$24,99 ou R$49,99/mês; fontes divergem). Desde 22/09/2026 inclui fila prioritária de GPU no Colab | 18+, SheerID, cartão | Sim | one.google.com/ai-student | 🔎 |
+| **Google AI Plus** | Gemini com limites 2x, 400 GB | 12 meses grátis; resgate até **31/12/2026**; depois renova sozinho a R$24,99/mês. Desde 22/09/2026 inclui fila prioritária de GPU no Colab | 18+, SheerID, cartão | Sim | one.google.com/ai-student | 🔎 |
 | **Google AI Pro + YouTube Premium** (estudante) | AI Pro + YouTube Premium + 5 TB | **R$35,99/mês** (70–75% off) por até 4 anos, revalidando todo ano | SheerID | Sim | blog.youtube (back to school 2026) | 🔎 |
 | **GitHub Student Developer Pack** | GitHub Pro + ~75 parceiros (abaixo) | grátis, verificação vale ~2 anos | e-mail acadêmico ou comprovante | Sim | education.github.com/pack | ✅ |
 | ↳ **Copilot Student** | autocomplete ilimitado, chat, agente, 200 créditos de IA/mês (modo Auto, sem escolher Claude/GPT) | grátis | Pack, "available to verified students" | Sim | education.github.com/pack | ✅ |
@@ -44,11 +46,11 @@ Encerrada (Framer 01/12, ElevenLabs e JetBrains 02/12, Synthesia 07/12).
 | ↳ Datadog, Sentry, New Relic, Doppler, Clerk, LocalStack | observabilidade e infra | grátis (Datadog Pro 2 anos) | Pack | Sim | idem | ✅ |
 | ↳ DataCamp, Deepnote, Camber | cursos de dados/ML, notebooks | DataCamp 3 meses; demais grátis | Pack | Sim | idem | ✅ |
 | **JetBrains Student Pack** | todas as IDEs com **AI Assistant e Junie** | grátis durante o curso | e-mail acadêmico ou Pack | Sim | jetbrains.com/academy/student-pack | 🔎 |
-| **Notion Education Plus** | Plus grátis; Notion AI com 50% off **ou** só trial de 30 dias (fontes divergem) | grátis | e-mail acadêmico | Sim | notion.com/help/notion-for-education | ⚠️ |
+| **Notion Education Plus** | Plus grátis + **50% off no Notion AI por 12 meses** (uma vez só; não vale para quem já assina) | grátis | e-mail acadêmico | Sim | notion.com/help/notion-for-education | 🔎 |
 | **Figma Education** | Professional + Figma Make com **3.000 créditos de IA/mês** | grátis | verificação | Sim | help.figma.com | 🔎 |
 | **Adobe CC Pro estudante** | 20+ apps com Firefly | R$55/mês no 1º ano (74% off) | matrícula | Sim | adobe.com/br/education | 🔎 |
 | **AWS Kiro Students** | agente de código Kiro, 1.000 créditos/mês por 1 ano, sem cartão | grátis | 132 universidades em 18 países; no Brasil, 13 (USP, Unicamp, Insper, PUC-MG…) | Sim (se a sua estiver) | kiro.dev/students | 🔎 |
-| Replit Core | agente de IA | 50% off ou US$15 off por 6 meses (fontes divergem) | e-mail acadêmico | incerto | replit.com/education | ⚠️ |
+| Replit Core | agente de IA | 50% off ou US$15 off por 6 meses (fontes divergem); o plano Starter saiu para novos usuários em nov/2026 | e-mail acadêmico | incerto | replit.com/education | ⚠️ |
 | **Lovable Pro** | criação de apps por IA | 50% off até 12 meses, qualquer país | estudante no plano grátis | Sim | lovable.dev/pt-br/students | 🔎 |
 | Perplexity Education Pro | Pro | ~US$10/mês (50% off) | SheerID | incerto | perplexity.ai | ⚠️ |
 | Canva para Universidades | Canva Pro com IA | grátis **se a universidade aderir** | conta institucional | depende | canva.com/pt_br/educacao | 🔎 |
@@ -117,6 +119,8 @@ de IA no Brasil com data confirmada até fevereiro. (O Cosmo Hacks é só para e
 | **ElevenLabs** | Startup Grants | **33M caracteres/12 meses (>US$5.500)** | <25 funcionários, qualquer país; logo + link no site por 12 meses | elevenlabs.io/startup-grants | 🔎 |
 | **Baseten** | Startup Program | até US$25k + US$2,5k (6 meses) | IA no centro do produto, cliente novo | baseten.co/startup-program | 🔎 |
 | **Deepgram** | Startup Program | a partir de US$1k (até US$100k), expira em 12 meses | captou <US$10M | deepgram.com/startup-program | 🔎 |
+| **Nimble** | for Startups (novo, 03/12/2026) | até US$20k em APIs de busca e dados da web, em 3 etapas | aplicação de ~2 min; não cita investidor | nimbleway.com/startups | 🔎 |
+| PyAI | for Startups (novo) | US$5k a 100k em voz com IA por 12 meses | site no ar, captou <US$10M, <7 anos; aceita empresa sem investidor | pyai.com/startups | ⚠️ |
 | **OpenRouter** | for Startups (novo) | US$3k–5k + taxa zerada por 12 meses | produto "AI-native", site + e-mail corporativo, gasto <US$500 no OpenRouter | openrouter.ai/startups | 🔎 |
 | **Zoom** | AI Launchpad (novo, 10/11/2026) | US$5k / US$50k / até US$150k em APIs de voz e IA conversacional | produto com voz/IA conversacional no centro; seleção contínua | zoom.ai/ai-launchpad | 🔎 |
 | **LiveKit** | Startups (novo) | US$6k em LiveKit Cloud + inferência | cliente novo, produto de voz ou vídeo | livekit.com/startups | 🔎 |
@@ -126,11 +130,11 @@ de IA no Brasil com data confirmada até fevereiro. (O Cosmo Hacks é só para e
 
 ### Só com investidor ou aceleradora (pular por enquanto)
 
-Together AI (até US$50k), Modal for Startups, Perplexity for Startups (US$5k), fal.ai (Brasil fora da região),
+Together AI (até US$50k; o tier Build de US$15k também depende de captação ⚠️), Modal for Startups, Perplexity for Startups (US$5k), fal.ai (Brasil fora da região),
 Fireworks, Anyscale, RunPod (Starter e Venture; listas de terceiros dizem que o Starter também exige VC ⚠️).
 
 **Encerrados em 2026:** GitHub Models (30/07), HF for Startups (o crédito grátis de inferência caiu para US$0,10/mês),
-SambaNova US$5 sem cartão, Fireworks US$1, Cerebras free tier (virou trial de US$5 com cartão),
+SambaNova US$5 sem cartão, API de inferência grátis da Hetzner (acaba em 08/12/2026), Fireworks US$1, Cerebras free tier (virou trial de US$5 com cartão),
 Groq for Startups ⚠️, Mistralship, Replicate for Startups ⚠️, Together free trial.
 
 ## 4. Nuvem e SaaS para empresas (perks)
