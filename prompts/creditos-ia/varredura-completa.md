@@ -22,16 +22,9 @@ Muitos sites estavam bloqueados na rede da pesquisa, então quase tudo é 🔎. 
 | 2027 (a anunciar) | Tecnova IV: nenhum estado abriu edital ainda (RN anunciou mais de R$8 mi para 2027) | PJ |
 | 1º sem. 2027 | Oracle ONE "AI For Tech" (formação grátis, 6 meses): pré-inscrição aberta ✅ | Estudante 18+ |
 
-### Black Friday 2026 (acaba em dias)
+### Black Friday 2026
 
-| Até | Oferta | Desconto | Link | Conf. |
-|---|---|---|---|---|
-| 01/12, 05h (Brasília) | **Framer** (sites) | 50% off no 1º ano do Pro anual + 2.000 créditos de agente; código BLACKFRIDAY26 | framer.com/black-friday | 🔎 |
-| 02/12, 01h59 (Brasília) | **ElevenLabs** | Creator anual US$99 no 1º ano (−55%); Pro anual −55% | elevenlabs.io/black-friday-promo | 🔎 |
-| 02/12 | **JetBrains** | 40% off em assinatura anual nova (código BF2026); para estudante já é grátis | blog.jetbrains.com | 🔎 |
-| 07/12 | Synthesia | Pro a US$19 no 1º mês | synthesia.io | ⚠️ |
-
-Sem promoção confirmada: Cursor, Notion, Lovable, Replit, n8n, Make, Zapier, Claude, ChatGPT, Supabase.
+Encerrada (Framer 01/12, ElevenLabs e JetBrains 02/12, Synthesia 07/12).
 
 ---
 
@@ -178,7 +171,7 @@ Segment ⚠️, Supabase direto ⚠️. **Stripe Atlas** dá mais de US$50k em p
 
 | Programa | O que dá | Valor | Inscrições | Link | Conf. |
 |---|---|---|---|---|---|
-| BNDES Garagem ciclo 3 | aceleração grátis, sem equity, prêmios | até R$1 mi em prêmios; 100 vagas | **encerra em 30/11/2026 às 23h59** (sem prorrogação); seleção até 12/02/2027 | garagem.bndes.gov.br | 🔎 |
+| BNDES Garagem ciclo 3 | aceleração grátis, sem equity, prêmios | até R$1 mi em prêmios; 100 vagas | encerrou em 30/11/2026; seleção até 12/02/2027 | garagem.bndes.gov.br | 🔎 |
 | **Sebrae + Embrapii** | P&D com até 90% coberto (pago via Unidade Embrapii) | R$116 mi no total | fluxo contínuo (confirmar) | embrapii.org.br | 🔎 |
 | **Tecnova IV** (MCTI/Finep) | subvenção não reembolsável | R$588,5 mi no total (com contrapartidas estaduais) | nenhum estado abriu ainda (em 30/11); RN prevê mais de R$8 mi em 2027 | finep.gov.br + FAP do estado | 🔎/⚠️ |
 | **Sebrae Startups** (plataforma) | cadastro grátis dá acesso ao clube de benefícios (AWS, Google Cloud, Microsoft, Notion, HubSpot…), em níveis bronze, prata e ouro | mais de R$250 mil em ofertas | contínuo; critério de nível não publicado | programas.sebraestartups.com.br | 🔎 |
@@ -189,7 +182,7 @@ Segment ⚠️, Supabase direto ⚠️. **Stripe Atlas** dá mais de US$50k em p
 | Prêmio Sebrae Startups | prêmio em dinheiro | campeã R$250 mil | 2026 fechado | sebrae.com.br | 🔎 |
 | AWS + governo do RS | créditos AWS | até US$5 mil | para empresas sediadas no RS | estado.rs.gov.br | ⚠️ |
 | AWS + Prefeitura do Rio (Rio.IA) | créditos AWS | até R$25,5 mil | para empresas com CNPJ no Rio | prefeitura.rio | ⚠️ |
-| Inova Startups (Sebrae/SC + Bossa) | aporte (equity) | até R$800 mil | encerra em 30/11/2026 (sem prorrogação); resultado em 28/02/2027 | inovastartups.com.br | ⚠️ |
+| Inova Startups (Sebrae/SC + Bossa) | aporte (equity) | até R$800 mil | encerrou em 30/11/2026; resultado em 28/02/2027 | inovastartups.com.br | ⚠️ |
 | Google for Startups Accelerator Brasil | aceleração + créditos | não divulgado | página ainda mostra o ciclo 2026; costuma abrir em janeiro | startup.google.com | ✅ |
 | FAPESP PIPE / FAPERJ / FAPEMIG | subvenção estadual | varia | acompanhar editais | sites das FAPs | 🔎/⚠️ |
 | SENAI/Finep Smart Factory (11ª chamada) | até 70% do projeto (indústria); aceita fornecedor de software | R$47,5 mi | janela 3: 23/11/2026 a 22/01/2027; janela 4 até mar/2027 | portaldaindustria.com.br | 🔎 |
