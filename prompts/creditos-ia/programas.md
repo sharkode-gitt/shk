@@ -1,4 +1,4 @@
-# Programas de créditos de IA e nuvem (atualizado em 30/11/2026)
+# Programas de créditos de IA e nuvem (atualizado em 07/12/2026)
 
 > Para todos os outros benefícios (ferramentas para estudante, outros provedores de IA, SaaS e programas brasileiros), veja [varredura-completa.md](varredura-completa.md).
 
@@ -18,7 +18,7 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 | 3 | Gemini API, nível grátis (AI Studio) | Grátis, limites baixos; modelos Flash | Conta Google; dados podem ser usados pelo Google | API Gemini | aistudio.google.com 🔎 |
 | 4 | Azure free account | US$200 / 30 dias | Cartão de crédito | Qualquer serviço da Microsoft fora da lista grátis (Azure OpenAI provavelmente incluída, mas sem texto oficial explícito). **Claude vetado** em free trial | azure.microsoft.com/free ✅ |
 | 5 | NVIDIA Developer Program / NIM API | **Acesso grátis e ilimitado para prototipagem** (sem crédito numerado); produção exige licença | Só cadastro | Modelos abertos via NIM | developer.nvidia.com/nim ✅ |
-| 6 | Vercel AI Gateway (free tier) | US$5 a cada 30 dias | Conta Vercel (perde o grátis se comprar créditos) | 109 modelos (GPT-5, Gemini Flash, Llama, Mistral, Qwen…). **Nenhum modelo Claude** | vercel.com/ai-gateway/models ✅ |
+| 6 | Vercel AI Gateway (free tier) | US$5 a cada 30 dias | Conta Vercel (perde o grátis se comprar créditos) | 109 modelos (GPT-5, Gemini Flash, Llama, Mistral, Qwen…). **Nenhum modelo Claude**. Até 31/12/2026, alguns modelos extras de graça (Fish Audio S3 Pro, Transcribe 2 Pro, Flint v1.1) | vercel.com/ai-gateway/models ✅ |
 | 7 | v0 Free | US$5/mês + 7 msgs/dia | Conta Vercel | v0 | v0.app/pricing ⚠️ |
 | 8 | Anthropic, créditos de conta nova | ⚠️ provavelmente não existe mais: a ajuda oficial manda adicionar saldo pago | — | API Claude | support.claude.com/en/articles/8114531 ✅ |
 
@@ -52,6 +52,7 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 | Grok for Startups (xAI) | [PJ] | **aplicação direta** (há também trilha via VC); e-mail corporativo; valor depende de captação, receita e gasto com IA | ~6 meses de uso; 20% na aprovação, créditos expiram em 6 meses | x.ai/startups/apply 🔎 |
 | NVIDIA Inception | [PJ] | empresa constituída, <10 anos, site, usa tecnologia NVIDIA; **exclui consultorias** | sem crédito próprio fixo; acesso a parceiros (ex.: Lambda US$1.000) | nvidia.com/en-us/startups ✅ |
 | Microsoft for Startups | [PJ] | empresa privada com fins lucrativos; **exclui consultorias e agências** ✅ | US$200 sem código de investidor (pede LinkedIn e cartão) / US$1.000 com código; até US$150k ao longo do tempo; não cobre Claude | learn.microsoft.com/en-us/startups ✅ |
+| OpenAI + AWS Daybreak (novo, re:Invent 01/12) | [PJ] | só clientes AWS de setores de serviços essenciais; modelos Daybreak de cibersegurança no Bedrock | até US$50k em créditos AWS, expiram em 31/03/2027 (não serve para agência) | openai.com/index/openai-aws-reinvent-2026 ✅ |
 | Programas AWS regionais (RJ / RS / Startup Inception) | [PJ] | editais locais + Activate | RJ até R$25,5 mil; RS até US$5 mil | editais municipais/estaduais ⚠️ |
 
 ## 3. Com investidor ou aceleradora parceira
