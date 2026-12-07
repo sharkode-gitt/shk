@@ -1,4 +1,4 @@
-# Varredura completa: créditos de IA e benefícios para estudante e empresa (atualizado em 30/11/2026)
+# Varredura completa: créditos de IA e benefícios para estudante e empresa (atualizado em 07/12/2026)
 
 Complementa o [programas.md](programas.md), que cobre os 9 provedores principais (OpenAI, Anthropic, xAI,
 Google, NVIDIA, AWS, Microsoft, Vercel). Aqui está **todo o resto**: ferramentas para estudante, outros
@@ -14,10 +14,12 @@ Muitos sites estavam bloqueados na rede da pesquisa, então quase tudo é 🔎. 
 | Prazo | O quê | Para quem |
 |---|---|---|
 | **08/12/2026** | Curso grátis de IA generativa em marketing da USP/FEA (5 mil vagas; não dá créditos) 🔎 | Qualquer pessoa |
-| **09/12/2026** | FAPEMIG 018/2026 HubMG Gov: submissão final (até R$2 mi por projeto) | PJ **de MG** |
+| **12–19/12/2026** | Hackathon NERDCONF "Merry Shipmas" (online, aberto a todos): US$100 em créditos da API da OpenAI por participante 🔎 | Qualquer pessoa |
+| **15/12/2026** | Sebrae "Negócio em dIA": capacitação grátis em IA (sem créditos) 🔎 | Pequeno empreendedor |
+| **18/12 e 23/12/2026** | FAPEMIG 018/2026 HubMG Gov **prorrogado**: manifestação do órgão até 18/12; projeto no Everest até 23/12 (até R$2 mi por projeto) 🔎 | PJ **de MG** |
 | **31/12/2026** | Google AI Plus grátis por 12 meses (resgate) | Estudante 18+ |
 | **25/01 – 11/02/2027** | DeveloperWeek 2027 Hackathon (online; prêmios com créditos; inscrição ainda "em breve") 🔎 | Qualquer pessoa |
-| **até 22/01/2027** | SENAI/Finep Smart Factory, janela 3 (até 70% não reembolsável) | PJ fornecedora de solução para indústria, com Instituto SENAI |
+| **até 22/01/2027** | SENAI/Finep Smart Factory, janela 3 (até 70% não reembolsável; restam R$16,6 mi em 04/12) | PJ fornecedora de solução para indústria, com Instituto SENAI |
 | **13/01/2027** | FAPESP PIPE Tecnologias Educacionais (só quem passou na pré-proposta) | PJ de SP |
 | 2027 (a anunciar) | Tecnova IV: nenhum estado abriu edital ainda (RN anunciou mais de R$8 mi para 2027) | PJ |
 | 1º sem. 2027 | Oracle ONE "AI For Tech" (formação grátis, 6 meses): pré-inscrição aberta ✅ | Estudante 18+ |
@@ -85,7 +87,8 @@ CNPq PIBITI (via edital da sua universidade), **Oracle ONE** com Alura (formaç�
 de 2027 e "AI For Business" no 2º; pré-inscrição aberta ✅ oracle.com/br/education/oracle-next-education),
 Programa Centelha 3 (todas as UFs encontradas já fecharam).
 
-**Hackathons com créditos (próximos):** DeveloperWeek 2027 Hackathon (25/01 a 11/02/2027, online) 🔎. Nenhum hackathon
+**Hackathons com créditos (próximos):** NERDCONF "Merry Shipmas" (12–19/12/2026, online, US$100 em créditos OpenAI por
+participante) 🔎; DeveloperWeek 2027 Hackathon (25/01 a 11/02/2027, online; inscrição ainda não abriu) 🔎. Nenhum hackathon
 de IA no Brasil com data confirmada até fevereiro. (O Cosmo Hacks é só para ensino médio, e o lablab × AMD acabou em 01/12.)
 
 ## 3. Outros provedores de IA: créditos e níveis grátis
@@ -175,9 +178,9 @@ Segment ⚠️, Supabase direto ⚠️. **Stripe Atlas** dá mais de US$50k em p
 | **Sebrae + Embrapii** | P&D com até 90% coberto (pago via Unidade Embrapii) | R$116 mi no total | fluxo contínuo (confirmar) | embrapii.org.br | 🔎 |
 | **Tecnova IV** (MCTI/Finep) | subvenção não reembolsável | R$588,5 mi no total (com contrapartidas estaduais) | nenhum estado abriu ainda (em 30/11); RN prevê mais de R$8 mi em 2027 | finep.gov.br + FAP do estado | 🔎/⚠️ |
 | **Sebrae Startups** (plataforma) | cadastro grátis dá acesso ao clube de benefícios (AWS, Google Cloud, Microsoft, Notion, HubSpot…), em níveis bronze, prata e ouro | mais de R$250 mil em ofertas | contínuo; critério de nível não publicado | programas.sebraestartups.com.br | 🔎 |
-| FAPEMIG 018/2026 HubMG Gov | inovação aberta para o setor público de MG, contrapartida de 10% | R$20 mi no total, até R$2 mi por projeto | submissão final até 09/12/2026 (sistema Everest) | fapemig.br | 🔎 |
+| FAPEMIG 018/2026 HubMG Gov | inovação aberta para o setor público de MG, contrapartida de 10% | R$20 mi no total, até R$2 mi por projeto | prorrogado: projeto no Everest até 23/12/2026 | fapemig.br | 🔎 |
 | FAPES Nova Economia Capixaba | subvenção | R$500 mil a R$3 mi | fluxo contínuo; só ES | sigfapes.es.gov.br | 🔎 |
-| FAPESP PIPE Tecnologias Educacionais | subvenção | – | proposta completa até 13/01/2027 (pré-proposta fechou em 12/11) | agencia.fapesp.br | 🔎 |
+| FAPESP PIPE Tecnologias Educacionais | subvenção | até R$500 mil por projeto (R$25 mi no total) | proposta completa até 13/01/2027 (pré-proposta fechou em 12/11) | agencia.fapesp.br | 🔎 |
 | **Sebrae Scale IA** | créditos AWS + NVIDIA + apoio do CEIA/UFG, para startups de IA voltadas a PMEs | não divulgado | edição 2026 terminou (mai–out); acompanhar a de 2027 | agenciasebrae.com.br | 🔎 |
 | Prêmio Sebrae Startups | prêmio em dinheiro | campeã R$250 mil | 2026 fechado | sebrae.com.br | 🔎 |
 | AWS + governo do RS | créditos AWS | até US$5 mil | para empresas sediadas no RS | estado.rs.gov.br | ⚠️ |
@@ -185,7 +188,7 @@ Segment ⚠️, Supabase direto ⚠️. **Stripe Atlas** dá mais de US$50k em p
 | Inova Startups (Sebrae/SC + Bossa) | aporte (equity) | até R$800 mil | encerrou em 30/11/2026; resultado em 28/02/2027 | inovastartups.com.br | ⚠️ |
 | Google for Startups Accelerator Brasil | aceleração + créditos | não divulgado | página ainda mostra o ciclo 2026; costuma abrir em janeiro | startup.google.com | ✅ |
 | FAPESP PIPE / FAPERJ / FAPEMIG | subvenção estadual | varia | acompanhar editais | sites das FAPs | 🔎/⚠️ |
-| SENAI/Finep Smart Factory (11ª chamada) | até 70% do projeto (indústria); aceita fornecedor de software | R$47,5 mi | janela 3: 23/11/2026 a 22/01/2027; janela 4 até mar/2027 | portaldaindustria.com.br | 🔎 |
+| SENAI/Finep Smart Factory (11ª chamada) | até 70% do projeto (indústria); aceita fornecedor de software | R$47,5 mi | janela 3: 23/11/2026 a 22/01/2027 (restam R$16,6 mi); janela 4 até mar/2027 | portaldaindustria.com.br | 🔎 |
 | Brasil Mais Produtivo | consultoria digital com 70% de subsídio | – | só para MPE industrial | brasilmaisprodutivo.mdic.gov.br | 🔎 |
 | InovAtiva, Porto Digital, Hotmilk, Cubo | aceleração e mentoria | – | ciclos 2026 fechados ou sem data | sites oficiais | ⚠️ |
 
