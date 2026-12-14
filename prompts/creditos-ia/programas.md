@@ -1,4 +1,4 @@
-# Programas de créditos de IA e nuvem (atualizado em 07/12/2026)
+# Programas de créditos de IA e nuvem (atualizado em 14/12/2026)
 
 > Para todos os outros benefícios (ferramentas para estudante, outros provedores de IA, SaaS e programas brasileiros), veja [varredura-completa.md](varredura-completa.md).
 
@@ -13,12 +13,12 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 
 | # | Programa | Valor | Precisa | Cobre | Link |
 |---|---|---|---|---|---|
-| 1 | AWS Free Tier (conta nova) | até US$200 (US$100 + US$100 por tarefas), 6 meses no plano Free | Nunca ter tido conta AWS. Desde out/2026, "a maioria dos clientes novos" não precisa de cartão | Nuvem; o Bedrock está disponível no plano Free, mas ⚠️ nenhuma página oficial diz que o crédito paga o Claude (cobrado via Marketplace) | aws.amazon.com/free ✅ |
+| 1 | AWS Free Tier (conta nova) | até US$200 (US$100 no cadastro + 5 de 7 tarefas a US$20 cada; Amplify e DynamoDB entraram em 07/12), 6 meses no plano Free | Nunca ter tido conta AWS. Desde out/2026, "a maioria dos clientes novos" não precisa de cartão | Nuvem; o Bedrock está disponível no plano Free, mas ⚠️ nenhuma página oficial diz que o crédito paga o Claude (cobrado via Marketplace) | aws.amazon.com/free ✅ |
 | 2 | Google Cloud Free Trial | US$300 / 90 dias | Cartão; nunca ter usado GCP pago | **Para cadastros desde 16/11/2026, NÃO paga Gemini/Vertex, Gemini API, modelos de parceiros (Claude), GPUs nem Marketplace.** Serve só para nuvem comum | docs.cloud.google.com/free/docs/free-cloud-features ✅ |
 | 3 | Gemini API, nível grátis (AI Studio) | Grátis, limites baixos; modelos Flash | Conta Google; dados podem ser usados pelo Google | API Gemini | aistudio.google.com 🔎 |
 | 4 | Azure free account | US$200 / 30 dias | Cartão de crédito | Qualquer serviço da Microsoft fora da lista grátis (Azure OpenAI provavelmente incluída, mas sem texto oficial explícito). **Claude vetado** em free trial | azure.microsoft.com/free ✅ |
 | 5 | NVIDIA Developer Program / NIM API | **Acesso grátis e ilimitado para prototipagem** (sem crédito numerado); produção exige licença | Só cadastro | Modelos abertos via NIM | developer.nvidia.com/nim ✅ |
-| 6 | Vercel AI Gateway (free tier) | US$5 a cada 30 dias | Conta Vercel (perde o grátis se comprar créditos) | 109 modelos (GPT-5, Gemini Flash, Llama, Mistral, Qwen…). **Nenhum modelo Claude**. Até 31/12/2026, alguns modelos extras de graça (Fish Audio S3 Pro, Transcribe 2 Pro, Flint v1.1) | vercel.com/ai-gateway/models ✅ |
+| 6 | Vercel AI Gateway (free tier) | US$5 a cada 30 dias | Conta Vercel (perde o grátis se comprar créditos) | 109 modelos (GPT-5, Gemini Flash, Llama, Mistral, Qwen…). **Nenhum modelo Claude**. Até 31/12/2026, alguns modelos extras de graça (Fish Audio S3 Pro, Transcribe 2 Pro; Flint v1.1 sem data de fim) | vercel.com/ai-gateway/models ✅ |
 | 7 | v0 Free | US$5/mês + 7 msgs/dia | Conta Vercel | v0 | v0.app/pricing ⚠️ |
 | 8 | Anthropic, créditos de conta nova | ⚠️ provavelmente não existe mais: a ajuda oficial manda adicionar saldo pago | — | API Claude | support.claude.com/en/articles/8114531 ✅ |
 
@@ -33,6 +33,7 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 | Pesquisador | OpenAI Researcher Access | até US$1.000 em API / 12 meses; **próxima rodada de análise em dezembro** | openai.com/form/researcher-access-program ✅ |
 | Pesquisador acadêmico | **ChatGPT for Academic Researchers** (novo) | ChatGPT Plus grátis por até 12 meses para o pesquisador + 2 colaboradores; 50 mil bolsas, **por ordem de chegada, aberto desde 23/11/2026**; não inclui API | chatgpt.com/academic-researchers/apply ✅ |
 | PI (líder de grupo de pesquisa) | Claude Team for Scientists | assento Standard grátis por 12 meses | claude.com/programs/team-plan-for-scientists ✅ |
+| Recém-formado (membro do dearCC) | Vercel + New Work Foundation (novo, 08/12) | parte de US$200 mil em tokens do AI Gateway (inclui Claude, GPT, Gemini) + US$100 mil em v0; valor por pessoa e países aceitos não publicados | ai.dearcc.org 🔎 |
 | Professor/pesquisador | Google Cloud for Education | US$100/professor, US$50/aluno; pesquisa US$5k | cloud.google.com/edu ✅ |
 | Estudante | Azure for Students | US$100 / 12 meses, **sem cartão** | azure.microsoft.com/free/students ✅ |
 | Estudante universitário (18+) | Google AI Plus | 12 meses (app, não API); resgate até 31/12/2026; depois R$24,99/mês | one.google.com/ai-student 🔎 |
