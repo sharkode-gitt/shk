@@ -25,9 +25,11 @@ Muitos sites estavam bloqueados na rede da pesquisa, então quase tudo é 🔎. 
 | 2027 (a anunciar) | Tecnova IV: nenhum estado abriu edital ainda (RN anunciou mais de R$8 mi para 2027) | PJ |
 | 1º sem. 2027 | Oracle ONE "AI For Tech" (formação grátis, 6 meses): pré-inscrição aberta ✅ | Estudante 18+ |
 
-### Black Friday 2026
+### Black Friday e fim de ano 2026
 
 Encerrada (Framer 01/12, ElevenLabs e JetBrains 02/12, Synthesia 07/12).
+
+**Promoções de fim de ano ativas:** Zapier MCP com chamadas de ferramenta grátis até **05/01/2027** (útil para automações) 🔎; Flowith até 70% off até 09/01/2027 ⚠️.
 
 **Fique de olho:** em 2025, o Google One/AI Pro teve 50% off no 1º ano do plano anual a partir de ~23/12. Ainda não foi anunciado para 2026 ⚠️.
 
@@ -38,7 +40,7 @@ Encerrada (Framer 01/12, ElevenLabs e JetBrains 02/12, Synthesia 07/12).
 | Programa | O que ganha | Valor | Requisito | Brasil? | Link | Conf. |
 |---|---|---|---|---|---|---|
 | **Google AI Plus** | Gemini com limites 2x, 400 GB | 12 meses grátis; resgate até **31/12/2026**; depois renova sozinho a R$24,99/mês. Desde 22/09/2026 inclui fila prioritária de GPU no Colab | 18+, SheerID, cartão | Sim | one.google.com/ai-student | 🔎 |
-| **Google AI Pro + YouTube Premium** (estudante) | AI Pro + YouTube Premium + 5 TB | **R$35,99/mês** (70–75% off) por até 4 anos, revalidando todo ano | SheerID | Sim | blog.youtube (back to school 2026) | 🔎 |
+| **Google AI Pro + YouTube Premium** (estudante) | AI Pro + YouTube Premium + 5 TB | **R$35,99/mês** (70–75% off) por até 4 anos, revalidando todo ano; outra fonte cita R$23,99 só pelo AI Pro ⚠️ | SheerID | Sim | blog.youtube (back to school 2026) | 🔎 |
 | **GitHub Student Developer Pack** | GitHub Pro + ~75 parceiros (abaixo) | grátis, verificação vale ~2 anos | e-mail acadêmico ou comprovante | Sim | education.github.com/pack | ✅ |
 | ↳ **Copilot Student** | autocomplete ilimitado, chat, agente, 200 créditos de IA/mês (modo Auto, sem escolher Claude/GPT) | grátis | Pack, "available to verified students" | Sim | education.github.com/pack | ✅ |
 | ↳ Heroku | hospedagem | US$13/mês por 24 meses | Pack | Sim | idem | ✅ |
@@ -51,11 +53,11 @@ Encerrada (Framer 01/12, ElevenLabs e JetBrains 02/12, Synthesia 07/12).
 | **Figma Education** | Professional + Figma Make com **3.000 créditos de IA/mês** | grátis | verificação | Sim | help.figma.com | 🔎 |
 | **Adobe CC Pro estudante** | 20+ apps com Firefly | R$55/mês no 1º ano (74% off) | matrícula | Sim | adobe.com/br/education | 🔎 |
 | **AWS Kiro Students** | agente de código Kiro, 1.000 créditos/mês por 1 ano, sem cartão | grátis | 132 universidades em 18 países; no Brasil, 13 (USP, Unicamp, Insper, PUC-MG…) | Sim (se a sua estiver) | kiro.dev/students | 🔎 |
-| Replit Core | agente de IA | 50% off ou US$15 off por 6 meses (fontes divergem); o plano Starter saiu para novos usuários em nov/2026 | e-mail acadêmico | incerto | replit.com/education | ⚠️ |
+| Replit Core | agente de IA | 50% off no Core (~US$10/mês; duração não confirmada); o plano Starter saiu para novos usuários em nov/2026 | e-mail acadêmico | incerto | replit.com/education | ⚠️ |
 | **Lovable Pro** | criação de apps por IA | 50% off até 12 meses, qualquer país | estudante no plano grátis | Sim | lovable.dev/pt-br/students | 🔎 |
 | Perplexity Education Pro | Pro | ~US$10/mês (50% off) | SheerID | incerto | perplexity.ai | ⚠️ |
 | Canva para Universidades | Canva Pro com IA | grátis **se a universidade aderir** | conta institucional | depende | canva.com/pt_br/educacao | 🔎 |
-| Microsoft 365 estudante | Copilot no Office | desconto (~R$26/mês); a oferta de 12 meses grátis do M365 Premium foi até 31/08/2026, status atual incerto | e-mail universitário | Sim | microsoft.com/microsoft-365/college-student-pricing | ⚠️ |
+| Microsoft 365 estudante | Copilot no Office | **50% off** no M365 com Copilot (os 12 meses grátis do Premium não aparecem para o Brasil) | e-mail acadêmico | Sim | microsoft.com/pt-br/education/students | 🔎 |
 
 **Encerrados ou só para os EUA:** Cursor Pro grátis (fechado em 25/06/2026; a Cursor promete promoções em eventos de campus), Codex for Students (US$100, só EUA/Canadá), Copilot Pro grátis (virou Copilot Student),
 ChatGPT Plus Back to School (EUA, até 31/10/2026), Google AI Pro grátis (só EUA em 2026), Colab Pro grátis (EUA),
@@ -68,7 +70,7 @@ Perplexity Pro grátis (virou desconto), Windsurf estudante (provavelmente acabo
 | **Azure for Students** | créditos Azure (inclui Azure OpenAI) | US$100/ano, renovável, **sem cartão** | e-mail institucional | Sim | azure.microsoft.com/free/students | ✅ |
 | **Microsoft Student Ambassadors** (relançado 30/03/2026) | Azure, M365 Copilot, VS Enterprise, voucher por marco | **US$150/mês em Azure** | 18+, ensino superior, qualquer curso | Sim | learn.microsoft.com/training/student-hub | 🔎 |
 | **AWS Student Rewards** (desde 20/08/2026) | Skill Builder premium 12 meses + créditos + voucher | US$10 (7 badges) +US$20 (14); voucher US$100 (21 badges) | e-mail universitário, 18+ | Sim | builder.aws.com/student-rewards | 🔎 |
-| **Kaggle Notebooks** | GPU/TPU grátis | ~30 h GPU/semana | telefone verificado | Sim | kaggle.com | ⚠️ |
+| **Kaggle Notebooks** | GPU/TPU grátis | ~30 h GPU/semana (a cota varia e aparece nas configurações da conta); sessões de 12 h | telefone verificado | Sim | kaggle.com/docs/notebooks | 🔎 |
 | **Google Colab (free)** | GPU T4 | sessões ~12 h | conta Google | Sim | colab.research.google.com | ⚠️ |
 | **Gemini API (AI Studio)** | API grátis (Flash) | limites no console; dados podem treinar | conta Google | Sim | aistudio.google.com | 🔎 |
 | **Modal Starter** | GPU serverless | **US$30/mês** em créditos (não acumulam) | conta (cartão: fontes divergem) | Sim | modal.com/pricing | 🔎 |
@@ -120,7 +122,8 @@ de IA no Brasil com data confirmada até fevereiro. (O Cosmo Hacks é só para e
 | **ElevenLabs** | Startup Grants | **33M caracteres/12 meses (>US$5.500)** | <25 funcionários, qualquer país; logo + link no site por 12 meses | elevenlabs.io/startup-grants | 🔎 |
 | **Baseten** | Startup Program | até US$25k + US$2,5k (6 meses) | IA no centro do produto, cliente novo | baseten.co/startup-program | 🔎 |
 | **Deepgram** | Startup Program | a partir de US$1k (até US$100k), expira em 12 meses | captou <US$10M | deepgram.com/startup-program | 🔎 |
-| **Nimble** | for Startups (novo, 03/12/2026) | até US$20k em APIs de busca e dados da web, em 3 etapas | aplicação de ~2 min; não cita investidor | nimbleway.com/startups | 🔎 |
+| **Nimble** | for Startups (novo, 03/12/2026) | até US$20k em APIs de busca e dados da web, em 3 etapas (US$2,5k na aprovação, +US$7,5k com o 1º fluxo no ar, +até US$10k) | **aceita bootstrapped**; aplicação de ~2 min | nimbleway.com/startups | 🔎 |
+| **Runware** | Startup Program, tier Starter (novo) | até US$1.000 em inferência de imagem/vídeo, sem expirar | bootstrapped ou pré-seed, produto funcionando | runware.ai/grant-program | 🔎 |
 | PyAI | for Startups (novo) | US$5k a 100k em voz com IA por 12 meses | site no ar, captou <US$10M, <7 anos; aceita empresa sem investidor | pyai.com/startups | ⚠️ |
 | **OpenRouter** | for Startups (novo) | US$3k–5k + taxa zerada por 12 meses | produto "AI-native", site + e-mail corporativo, gasto <US$500 no OpenRouter | openrouter.ai/startups | 🔎 |
 | **Zoom** | AI Launchpad (novo, 10/11/2026) | US$5k / US$50k / até US$150k em APIs de voz e IA conversacional | produto com voz/IA conversacional no centro; seleção contínua | zoom.ai/ai-launchpad | 🔎 |
