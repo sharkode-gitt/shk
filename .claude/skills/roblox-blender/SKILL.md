@@ -25,6 +25,8 @@ Para cada `.obj`/`.fbx` encontrado, o script:
 - junta tudo em uma malha com modificador Armature, vira o personagem para `-Y`, põe os pés no chão e o coloca em uma collection própria, ao lado dos outros (`ESPACO`);
 - se o arquivo já tiver uma armature (FBX com rig), só posiciona o personagem.
 
+Para tirar um acessório (ex.: a coroa da emily), coloque o grupo do OBJ em `REMOVER` no topo do script: `REMOVER = {"emily": ["Handle2"]}`. Os nomes dos grupos aparecem nas linhas `g ...` do `.obj`. O arquivo original não é alterado.
+
 Um arquivo com outra quantidade de partes é importado sem rig, e um aviso aparece no console.
 
 ## 3. Animar

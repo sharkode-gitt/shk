@@ -20,6 +20,8 @@ from mathutils import Matrix, Vector
 
 PASTA = "//characters"   # usado quando roda dentro do Blender ("//" = pasta do .blend)
 ESPACO = 2.0             # distancia entre um personagem e outro
+# acessorios que nao devem entrar, por personagem (nome do arquivo sem extensao -> grupos do OBJ)
+REMOVER = {"emily": ["Handle2"]}  # Handle2 = coroa
 
 R15_PAIS = {
     "LowerTorso": "HumanoidRootPart", "UpperTorso": "LowerTorso", "Head": "UpperTorso",
@@ -194,6 +196,9 @@ def importar_personagem(arquivo, x):
         return 3.0
 
     malhas = [o for o in novos if o.type == "MESH"]
+    for o in [o for o in malhas if o.name.split(".")[0] in REMOVER.get(nome, [])]:
+        malhas.remove(o)
+        bpy.data.objects.remove(o)
     acessorios = [o for o in malhas if o.name.startswith("Handle")]
     corpo = [o for o in malhas if o not in acessorios]
     if len(corpo) not in (6, 15):
