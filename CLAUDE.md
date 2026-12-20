@@ -19,9 +19,10 @@ Na nuvem não há placa de vídeo, então use `pip install bpy` em um venv e Cyc
 ## O motor que deu certo (fica no PC do usuário, ainda não está no repositório)
 - Os 9 vídeos que deram certo foram feitos com o motor em `D:\Claude\teste novo in this town\town-story-engine-run` ("In This Town"),
   seguindo as regras de `D:\Claude\roblox studio video\REGRAS_SEM_MOTOR.md`. Não vieram de uma skill pronta.
-- **Esta é a referência principal.** Quando esses arquivos estiverem acessíveis (copiados para o repositório ou com o PC conectado
-  por Remote Control), estude-os e alinhe o `blender/story.py` a eles: regras, formato dos roteiros, cenários e estilo.
-  O `blender/story.py` atual foi portado do motor `3d/` do branch `feat/engine`, não desse motor.
+- **Decisão do usuário: esse motor e essas regras são a base.** Use-os como estão e só **acrescente o que o usuário pedir**
+  (por exemplo, a parte do Blender). Não troque nem "melhore" por conta própria o que já funciona nos 9 vídeos.
+- Para ler esses arquivos: o PC precisa estar conectado por Remote Control, ou as duas pastas precisam estar copiadas no repositório.
+- O `blender/story.py` atual foi portado do motor `3d/` do branch `feat/engine`, não desse motor. Se houver conflito, vale o motor In This Town.
 
 ## Pendências
 - As skills `roblox-studio-short-v2`, `roblox-video-skin` e `rea-video` ficam no PC do usuário e não estão neste repositório. Se ele as copiar para `.claude/skills/`, compare com o `blender/story.py`.
