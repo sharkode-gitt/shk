@@ -1,0 +1,25 @@
+{
+  "id": "ben",
+  "name": "Ben",
+  "age": 13,
+  "personality": "friendly and curious (edit this in character.json)",
+  "look": "white rabbit-mask head with a red mask stripe and blue eyes, red hoodie, black pants",
+  "color": "#ff6b6b",
+  "model": {
+    "obj": "ben.obj",
+    "mtl": "ben.mtl",
+    "atlas": "Misfitsbsthree1_diff.png",
+    "face": {
+      "style": "cute",
+      "rect": {
+        "x": 125,
+        "y": 415,
+        "w": 142,
+        "h": 162
+      },
+      "skin": "#f8f8f8",
+      "flipX": true
+    },
+    "unflipped": []
+  }
+}

@@ -41,3 +41,6 @@ Um arquivo com outra quantidade de partes é importado sem rig, e um aviso apare
 - Textura rosa: os `.png` não estão na mesma pasta do `.mtl`.
 - Lados trocados ou personagem de costas no R6: gire 180° em Z no Object Mode e aplique (Ctrl+A).
 - O aviso `map_Ka not supported` do importador OBJ é normal e pode ser ignorado.
+
+## Histórias completas
+Para um vídeo inteiro (roteiro, cenários, câmeras, legendas e MP4), use a skill **blender-stories** (`blender/story.py`).

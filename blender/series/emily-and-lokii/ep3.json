@@ -1,0 +1,248 @@
+{
+  "title": "Bacon Is Angry",
+  "music": "funny",
+  "protagonist": "emily",
+  "cast": [
+    {
+      "id": "emily",
+      "ref": "emily"
+    },
+    {
+      "id": "lokii",
+      "ref": "lokii"
+    },
+    {
+      "id": "bacon",
+      "ref": "bacon"
+    }
+  ],
+  "scenes": [
+    {
+      "set": "school_hallway",
+      "time": "morning",
+      "music": "funny",
+      "cast": [
+        "bacon",
+        "emily"
+      ],
+      "starts": {
+        "emily": "entry"
+      },
+      "beats": [
+        {
+          "narrate": "We found Bacon at his locker. He was not happy.",
+          "shot": "wide",
+          "do": [
+            {
+              "who": "bacon",
+              "act": "idle",
+              "face": "angry"
+            },
+            {
+              "who": "emily",
+              "act": "walk_to",
+              "face": "neutral",
+              "at": "bacon"
+            }
+          ]
+        },
+        {
+          "say": {
+            "who": "bacon",
+            "line": "[shouting] Who took my backpack?!"
+          },
+          "shot": "closeup:bacon",
+          "do": [
+            {
+              "who": "bacon",
+              "act": "talk",
+              "face": "angry"
+            }
+          ]
+        },
+        {
+          "narrate": "I tried to calm him down.",
+          "shot": "closeup:emily",
+          "do": [
+            {
+              "who": "emily",
+              "act": "idle",
+              "face": "neutral"
+            }
+          ]
+        },
+        {
+          "say": {
+            "who": "emily",
+            "line": "Nobody took it. Lokii found it."
+          },
+          "shot": "two_shot:bacon,emily",
+          "do": [
+            {
+              "who": "emily",
+              "act": "talk",
+              "face": "neutral"
+            },
+            {
+              "who": "bacon",
+              "act": "idle",
+              "face": "angry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set": "school_hallway",
+      "time": "morning",
+      "music": "funny",
+      "cast": [
+        "lokii",
+        "bacon"
+      ],
+      "starts": {
+        "lokii": "entry"
+      },
+      "beats": [
+        {
+          "narrate": "Lokii stepped forward, holding the backpack.",
+          "shot": "two_shot:lokii,bacon",
+          "do": [
+            {
+              "who": "lokii",
+              "act": "walk_to",
+              "face": "neutral",
+              "at": "bacon",
+              "item": "backpack"
+            },
+            {
+              "who": "bacon",
+              "act": "idle",
+              "face": "scared"
+            }
+          ]
+        },
+        {
+          "say": {
+            "who": "lokii",
+            "line": "Here is your backpack."
+          },
+          "shot": "closeup:lokii",
+          "do": [
+            {
+              "who": "lokii",
+              "act": "talk",
+              "face": "neutral"
+            },
+            {
+              "who": "bacon",
+              "act": "idle",
+              "face": "shocked"
+            }
+          ]
+        },
+        {
+          "narrate": "Bacon blinked. Then he smiled.",
+          "shot": "closeup:bacon",
+          "do": [
+            {
+              "who": "bacon",
+              "act": "laugh",
+              "face": "happy"
+            }
+          ]
+        },
+        {
+          "say": {
+            "who": "bacon",
+            "line": "Thanks, spooky guy! My birthday party is tomorrow. You can come."
+          },
+          "shot": "closeup:bacon",
+          "do": [
+            {
+              "who": "bacon",
+              "act": "talk",
+              "face": "happy"
+            }
+          ]
+        },
+        {
+          "narrate": "But there was a catch.",
+          "shot": "closeup:bacon",
+          "do": [
+            {
+              "who": "bacon",
+              "act": "idle",
+              "face": "smug"
+            }
+          ]
+        },
+        {
+          "say": {
+            "who": "bacon",
+            "line": "But only if you take off the mask."
+          },
+          "shot": "closeup:bacon",
+          "do": [
+            {
+              "who": "bacon",
+              "act": "talk",
+              "face": "smug"
+            }
+          ]
+        },
+        {
+          "narrate": "Lokii went very quiet.",
+          "shot": "closeup:lokii",
+          "do": [
+            {
+              "who": "lokii",
+              "act": "idle",
+              "face": "sad"
+            }
+          ]
+        },
+        {
+          "say": {
+            "who": "lokii",
+            "line": "[sad] I... cannot."
+          },
+          "shot": "closeup:lokii",
+          "do": [
+            {
+              "who": "lokii",
+              "act": "talk",
+              "face": "neutral"
+            }
+          ]
+        },
+        {
+          "narrate": "[excited] Want the finale? Like and subscribe!",
+          "shot": "two_shot:lokii,bacon",
+          "do": [
+            {
+              "who": "lokii",
+              "act": "idle",
+              "face": "neutral"
+            },
+            {
+              "who": "bacon",
+              "act": "wave",
+              "face": "happy"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "episode": {
+    "series": "emily-and-lokii",
+    "number": 3,
+    "of": 4
+  },
+  "cta": {
+    "kind": "subscribe",
+    "next": 4
+  },
+  "wants": []
+}

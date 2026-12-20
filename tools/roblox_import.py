@@ -100,9 +100,9 @@ def classificar(partes):
     return nomes, frente
 
 
-def endireitar(objs, frente):
-    """Gira para o personagem olhar para -Y (frente no Blender) e poe os pes no chao em x=y=0."""
-    giro = Matrix.Rotation(math.atan2(frente.x, -frente.y), 4, "Z") if frente.length else Matrix()
+def endireitar(objs, frente, olhar=Vector((0, -1, 0))):
+    """Gira para o personagem olhar para `olhar` (padrao -Y, a frente no Blender) e poe os pes no chao em x=y=0."""
+    giro = Matrix.Rotation(math.atan2(olhar.y, olhar.x) - math.atan2(frente.y, frente.x), 4, "Z") if frente.length else Matrix()
     for o in objs:
         o.data.transform(giro @ o.matrix_world)
         o.matrix_world = Matrix()
@@ -115,7 +115,9 @@ def endireitar(objs, frente):
     return mx.x - mn.x
 
 
-def montar_rig(nome, partes, acessorios, colecao):
+def montar_rig(nome, partes, acessorios, colecao, vertical=False, presos=None):
+    """vertical=True: todos os ossos apontam para cima, assim os eixos locais de cada osso sao os eixos do mundo
+    (usado pelo motor de historias). `presos`: {acessorio: parte} vindo do parts.json, no lugar da adivinhacao."""
     pais = R15_PAIS if "LowerTorso" in partes else R6_PAIS
     raiz_parte = "LowerTorso" if pais is R15_PAIS else "Torso"
     cx = {n: bbox(o) for n, o in partes.items()}
@@ -142,6 +144,8 @@ def montar_rig(nome, partes, acessorios, colecao):
             cauda = 2 * centro(b) - cabeca
         if (cauda - cabeca).length < 0.05:
             cauda = cabeca + Vector((0, 0, 0.3))
+        if vertical:
+            cauda = cabeca + Vector((0, 0, 0.5))
         osso = arm_data.edit_bones.new(parte)
         osso.head, osso.tail = cabeca, cauda
         osso.parent = ossos[pais[parte]]
@@ -158,7 +162,9 @@ def montar_rig(nome, partes, acessorios, colecao):
     alvo = {o: n for n, o in partes.items()}
     for acc in acessorios:
         b = bbox(acc)
-        if b[1].z > cx["Head"][1].z - 0.1:
+        if presos and presos.get(acc) in cx:
+            alvo[acc] = presos[acc]
+        elif b[1].z > cx["Head"][1].z - 0.1:
             alvo[acc] = "Head"
         else:
             alvo[acc] = max(cx, key=lambda n: volume_comum(b, cx[n]))

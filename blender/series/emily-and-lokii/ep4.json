@@ -1,0 +1,261 @@
+{
+  "title": "Mask or Friend?",
+  "music": "sad",
+  "protagonist": "emily",
+  "cast": [
+    {
+      "id": "emily",
+      "ref": "emily"
+    },
+    {
+      "id": "lokii",
+      "ref": "lokii"
+    },
+    {
+      "id": "bacon",
+      "ref": "bacon"
+    }
+  ],
+  "scenes": [
+    {
+      "set": "park",
+      "time": "afternoon",
+      "music": "sad",
+      "cast": [
+        "lokii",
+        "bacon"
+      ],
+      "starts": {
+        "lokii": "entry"
+      },
+      "beats": [
+        {
+          "narrate": "The party was in the park. Lokii came with a gift.",
+          "shot": "two_shot:lokii,bacon",
+          "do": [
+            {
+              "who": "lokii",
+              "act": "walk_to",
+              "face": "neutral",
+              "at": "bacon",
+              "item": "gift"
+            },
+            {
+              "who": "bacon",
+              "act": "idle",
+              "face": "happy"
+            }
+          ]
+        },
+        {
+          "narrate": "Then Bacon saw the mask.",
+          "shot": "closeup:bacon",
+          "do": [
+            {
+              "who": "bacon",
+              "act": "idle",
+              "face": "angry"
+            }
+          ]
+        },
+        {
+          "say": {
+            "who": "bacon",
+            "line": "[shouting] No masks at my party!"
+          },
+          "shot": "closeup:bacon",
+          "do": [
+            {
+              "who": "bacon",
+              "act": "point",
+              "face": "angry"
+            }
+          ]
+        },
+        {
+          "narrate": "Lokii's shoulders dropped.",
+          "shot": "closeup:lokii",
+          "do": [
+            {
+              "who": "lokii",
+              "act": "idle",
+              "face": "sad"
+            }
+          ]
+        },
+        {
+          "say": {
+            "who": "lokii",
+            "line": "[sad] Then I will go home."
+          },
+          "shot": "closeup:lokii",
+          "do": [
+            {
+              "who": "lokii",
+              "act": "talk",
+              "face": "neutral"
+            }
+          ]
+        },
+        {
+          "narrate": "And he walked away, slowly.",
+          "shot": "wide",
+          "do": [
+            {
+              "who": "lokii",
+              "act": "walk_to",
+              "face": "sad",
+              "at": "entry"
+            },
+            {
+              "who": "bacon",
+              "act": "idle",
+              "face": "angry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set": "park",
+      "time": "afternoon",
+      "music": "sad",
+      "cast": [
+        "emily",
+        "bacon"
+      ],
+      "starts": {
+        "emily": "entry"
+      },
+      "beats": [
+        {
+          "narrate": "I could not let him leave.",
+          "shot": "wide",
+          "do": [
+            {
+              "who": "emily",
+              "act": "walk_to",
+              "face": "sad",
+              "at": "bacon"
+            },
+            {
+              "who": "bacon",
+              "act": "idle",
+              "face": "angry"
+            }
+          ]
+        },
+        {
+          "say": {
+            "who": "emily",
+            "line": "[whispers] Wait. Please don't go."
+          },
+          "shot": "two_shot:emily,bacon",
+          "do": [
+            {
+              "who": "emily",
+              "act": "talk",
+              "face": "sad"
+            },
+            {
+              "who": "bacon",
+              "act": "idle",
+              "face": "angry"
+            }
+          ]
+        },
+        {
+          "narrate": "Bacon crossed his arms.",
+          "shot": "closeup:bacon",
+          "do": [
+            {
+              "who": "bacon",
+              "act": "idle",
+              "face": "angry"
+            }
+          ]
+        },
+        {
+          "say": {
+            "who": "bacon",
+            "line": "Emily, choose: him or my party!"
+          },
+          "shot": "closeup:bacon",
+          "do": [
+            {
+              "who": "bacon",
+              "act": "talk",
+              "face": "angry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set": "park",
+      "time": "afternoon",
+      "music": "sad",
+      "cast": [
+        "emily",
+        "lokii"
+      ],
+      "beats": [
+        {
+          "narrate": "My heart said one thing. My friends said another.",
+          "shot": "push_in:emily",
+          "do": [
+            {
+              "who": "emily",
+              "act": "idle",
+              "face": "sad"
+            },
+            {
+              "who": "lokii",
+              "act": "idle",
+              "face": "sad"
+            }
+          ]
+        },
+        {
+          "narrate": "Now I need your help.",
+          "shot": "closeup:emily",
+          "do": [
+            {
+              "who": "emily",
+              "act": "talk",
+              "face": "sad"
+            }
+          ]
+        },
+        {
+          "narrate": "[excited] Should I be Lokii's friend? Comment A for yes, or B for no!",
+          "shot": "two_shot:emily,lokii",
+          "do": [
+            {
+              "who": "emily",
+              "act": "idle",
+              "face": "neutral"
+            },
+            {
+              "who": "lokii",
+              "act": "idle",
+              "face": "neutral"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "episode": {
+    "series": "emily-and-lokii",
+    "number": 4,
+    "of": 4
+  },
+  "cta": {
+    "kind": "choice",
+    "question": "Should Emily be Lokii's friend?",
+    "a": "Yes, be his friend",
+    "b": "No, stay away"
+  },
+  "wants": []
+}

@@ -1,0 +1,51 @@
+{
+  "id": "sammy",
+  "name": "Sammy",
+  "age": 13,
+  "personality": "friendly and curious (edit this in character.json)",
+  "look": "yellow classic face, red top hat, red outfit, silver spider necklace",
+  "color": "#ff9f1c",
+  "model": {
+    "obj": "sammy.obj",
+    "mtl": "sammy.mtl",
+    "atlas": "Spydersammy1_diff.png",
+    "face": {
+      "style": "cute",
+      "rect": {
+        "x": 126,
+        "y": 418,
+        "w": 140,
+        "h": 147
+      },
+      "skin": "#f5ce2c",
+      "flipX": false,
+      "clear": [
+        {
+          "x": 142,
+          "y": 272,
+          "w": 115,
+          "h": 111
+        },
+        {
+          "x": 281,
+          "y": 278,
+          "w": 91,
+          "h": 64
+        },
+        {
+          "x": 267,
+          "y": 393,
+          "w": 18,
+          "h": 17
+        },
+        {
+          "x": 293,
+          "y": 390,
+          "w": 90,
+          "h": 25
+        }
+      ]
+    },
+    "unflipped": []
+  }
+}
