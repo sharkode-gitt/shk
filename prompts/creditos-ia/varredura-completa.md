@@ -1,4 +1,4 @@
-# Varredura completa: créditos de IA e benefícios para estudante e empresa (atualizado em 14/12/2026)
+# Varredura completa: créditos de IA e benefícios para estudante e empresa (atualizado em 21/12/2026)
 
 Complementa o [programas.md](programas.md), que cobre os 9 provedores principais (OpenAI, Anthropic, xAI,
 Google, NVIDIA, AWS, Microsoft, Vercel). Aqui está **todo o resto**: ferramentas para estudante, outros
@@ -13,15 +13,16 @@ Muitos sites estavam bloqueados na rede da pesquisa, então quase tudo é 🔎. 
 
 | Prazo | O quê | Para quem |
 |---|---|---|
-| **até 19/12/2026** | Hackathon NERDCONF "Merry Shipmas" (online, em andamento): US$1,5 mil em créditos Nebius para os 2 primeiros; os US$100 em créditos OpenAI por participante não têm confirmação oficial ⚠️ | Qualquer pessoa |
-| **15/12/2026** | Sebrae "Negócio em dIA": capacitação grátis em IA (sem créditos); não reencontrado nesta semana ⚠️ | Pequeno empreendedor |
-| **18/12 e 23/12/2026** | FAPEMIG 018/2026 HubMG Gov **prorrogado**: pré-proposta/manifestação até 11/12 ou 18/12 (fontes divergem ⚠️); projeto no Everest até 23/12 (até R$2 mi por projeto) | PJ **de MG** |
-| **31/12/2026** | Google AI Plus grátis por 12 meses (resgate) | Estudante 18+ |
-| **25/01 – 11/02/2027** | DeveloperWeek 2027 Hackathon (online; 1º lugar US$200 e 2º US$100 em créditos de API; inscrição ainda "em breve") 🔎 | Qualquer pessoa |
-| **até 25/01/2027** | Twilio Voice AI Hackathon (online, Devpost): US$30 mil em prêmios 🔎 | Qualquer pessoa |
-| **fev/2027** ⚠️ | Epicentro da IA Goiás, 2ª ed.: incubação sem equity, R$200 mil para cada uma de 10 startups de IA de qualquer estado (só notícia; confirmar edital) | PJ de IA |
-| **até 22/01/2027** | SENAI/Finep Smart Factory, janela 3 (até 70% não reembolsável; restam R$16,6 mi em 04/12) | PJ fornecedora de solução para indústria, com Instituto SENAI |
-| **13/01/2027** | FAPESP PIPE Tecnologias Educacionais (só quem passou na pré-proposta) | PJ de SP |
+| **31/12/2026** | Google AI Plus grátis por 12 meses (resgate; sem prorrogação; pede cartão; não vale conta Workspace da faculdade) 🔎 | Estudante 18+ |
+| **03/01/2027** | Vercel "Holiday bundle": 1º mês de Pro + Token Pass por US$10 (pago; só modelos abertos, sem Claude) ✅ | Times novos na Vercel |
+| **05/01/2027, 12h ET** | Zapier MCP: chamadas de ferramenta grátis (não gastam tasks) 🔎 | Qualquer conta Zapier |
+| **10/01/2027** | Itaipu Parquetec "Acelera Oeste" (com Sismetro): R$150 mil para 2 startups, gestão de manutenção e indicadores (só notícia; edital não lido) 🔎 | Startup de qualquer estado |
+| **13/01/2027** | FAPESP PIPE Tecnologias Educacionais (só quem passou na pré-proposta) ✅ | PJ de SP |
+| **18/01/2027** | FAPEMIG 018/2026 HubMG Gov **prorrogado de novo**: prévia por e-mail até 21/12; projeto no Everest até 18/01/2027 (a tabela da 2ª retificação ainda diz 23/12 ⚠️); até R$2 mi por projeto | PJ **de MG** |
+| **até 22/01/2027** | SENAI/Finep Smart Factory, janela 3 (até 70% não reembolsável; restam R$16,6 mi em 04/12) 🔎 | PJ fornecedora de solução para indústria, com Instituto SENAI |
+| **até 25/01/2027, 19h de Brasília** | Twilio Voice AI Hackathon (online, Devpost): US$30 mil em prêmios, 2 trilhas, resultado em 19/02 🔎 | Qualquer pessoa |
+| **25/01 – 11/02/2027** | DeveloperWeek 2027 Hackathon (online; 1º lugar US$200 e 2º US$100 em créditos de API, mais US$200 em vale Amazon; inscrição ainda "Coming Soon") ✅ | Qualquer pessoa |
+| **fev/2027** ⚠️ | Epicentro da IA Goiás, 2ª ed.: incubação sem equity, R$200 mil para cada uma de 10 startups de IA de qualquer estado (só notícia; nenhum edital até 21/12) | PJ de IA |
 | 2027 (a anunciar) | Tecnova IV: nenhum estado abriu edital ainda (RN anunciou mais de R$8 mi para 2027) | PJ |
 | 1º sem. 2027 | Oracle ONE "AI For Tech" (formação grátis, 6 meses): pré-inscrição aberta ✅ | Estudante 18+ |
 
@@ -29,7 +30,7 @@ Muitos sites estavam bloqueados na rede da pesquisa, então quase tudo é 🔎. 
 
 Encerrada (Framer 01/12, ElevenLabs e JetBrains 02/12, Synthesia 07/12).
 
-**Promoções de fim de ano ativas:** Zapier MCP com chamadas de ferramenta grátis até **05/01/2027** (útil para automações) 🔎; Flowith até 70% off até 09/01/2027 ⚠️.
+**Promoções de fim de ano ativas:** Zapier MCP com chamadas de ferramenta grátis até **05/01/2027, 12h ET** (útil para automações; depois, 1 ou 2 tasks por chamada, fontes da Zapier divergem) 🔎; Vercel Holiday bundle (Pro + Token Pass por US$10 no 1º mês, até 03/01/2027; pago) ✅; Flowith até 70% off até 09/01/2027 (não reencontrado em 21/12) ⚠️. Nenhuma promoção de Natal de ChatGPT, Claude, Perplexity, Cursor ou Lovable encontrada.
 
 **Fique de olho:** em 2025, o Google One/AI Pro teve 50% off no 1º ano do plano anual a partir de ~23/12. Ainda não foi anunciado para 2026 ⚠️.
 
@@ -73,7 +74,7 @@ Perplexity Pro grátis (virou desconto), Windsurf estudante (provavelmente acabo
 | **Kaggle Notebooks** | GPU/TPU grátis | ~30 h GPU/semana (a cota varia e aparece nas configurações da conta); sessões de 12 h | telefone verificado | Sim | kaggle.com/docs/notebooks | 🔎 |
 | **Google Colab (free)** | GPU T4 | sessões ~12 h | conta Google | Sim | colab.research.google.com | ⚠️ |
 | **Gemini API (AI Studio)** | API grátis (Flash) | limites no console; dados podem treinar | conta Google | Sim | aistudio.google.com | 🔎 |
-| **Modal Starter** | GPU serverless | **US$30/mês** em créditos (não acumulam) | conta (cartão: fontes divergem) | Sim | modal.com/pricing | 🔎 |
+| **Modal Starter** | GPU serverless | **US$30/mês** em créditos (não acumulam) | conta (fontes de 2026 dizem sem cartão) | Sim | modal.com/pricing | 🔎 |
 | **Oracle University** | certificações **grátis**: OCI AI Foundations, Agentic AI Foundations, Architect Associate | grátis | conta MyLearn | Sim | mylearn.oracle.com | 🔎 |
 | Oracle Academy Cloud | créditos OCI | US$300/1 ano | universidade membro | se membro | academy.oracle.com | 🔎 |
 | Google Skills | labs/badges | 200 créditos (1 ano) | universidade | provável | cloud.google.com/edu/students | 🔎 |
@@ -92,8 +93,9 @@ CNPq PIBITI (via edital da sua universidade), **Oracle ONE** com Alura (formaç�
 de 2027 e "AI For Business" no 2º; pré-inscrição aberta ✅ oracle.com/br/education/oracle-next-education),
 Programa Centelha 3 (todas as UFs encontradas já fecharam).
 
-**Hackathons com créditos (próximos):** NERDCONF "Merry Shipmas" (até 19/12/2026, online; créditos Nebius para os vencedores) 🔎;
-Twilio Voice AI Hackathon (inscrição até 25/01/2027) 🔎; DeveloperWeek 2027 Hackathon (25/01 a 11/02/2027, online; inscrição ainda não abriu) 🔎. Nenhum hackathon
+**Hackathons com créditos (próximos):** Twilio Voice AI Hackathon (entrega até 25/01/2027) 🔎; DeveloperWeek 2027 Hackathon
+(25/01 a 11/02/2027, online; inscrição ainda não abriu) ✅; Agents & APIs, Postman × Anthropic (29–30/01/2027; local e créditos a confirmar) ⚠️;
+AI Vibecoding Hackathon 2027 (21–24/02/2027; 1º lugar US$5k + US$5k em créditos de IA; foco na Índia, elegibilidade não confirmada) ⚠️. Nenhum hackathon
 de IA no Brasil com data confirmada até fevereiro. (O Cosmo Hacks é só para ensino médio, e o lablab × AMD acabou em 01/12.)
 
 ## 3. Outros provedores de IA: créditos e níveis grátis
@@ -103,7 +105,7 @@ de IA no Brasil com data confirmada até fevereiro. (O Cosmo Hacks é só para e
 | Provedor | O que ganha | Link | Conf. |
 |---|---|---|---|
 | **Modal** | US$30/mês recorrente em GPU/CPU | modal.com/pricing | 🔎 |
-| **Groq** | API de LLM grátis (~30 req/min) | console.groq.com | 🔎 |
+| **Groq** | API de LLM grátis (limites variam: docs dizem ~30 req/min, mas há relatos de corte para 10 req/min e 100 req/dia desde 14/12 ⚠️; veja Limits no console) | console.groq.com | 🔎 |
 | **Mistral** (Experiment) | API grátis com limite; só SMS; dados podem treinar (os US$10/mês em créditos saíram da página em out/2026) | console.mistral.ai | ⚠️ |
 | **OpenRouter** (modelos `:free`) | 20 req/min; 50 req/dia (1.000/dia após comprar US$10 uma vez) | openrouter.ai | 🔎 |
 | **Cloudflare Workers AI** | 10.000 neurons/dia (desde 28/07/2026, modelos grandes como Kimi K2.6 e GLM-5.2 exigem o plano pago de US$5) | developers.cloudflare.com/workers-ai | 🔎 |
@@ -123,8 +125,9 @@ de IA no Brasil com data confirmada até fevereiro. (O Cosmo Hacks é só para e
 | **Baseten** | Startup Program | até US$25k + US$2,5k (6 meses) | IA no centro do produto, cliente novo | baseten.co/startup-program | 🔎 |
 | **Deepgram** | Startup Program | a partir de US$1k (até US$100k), expira em 12 meses | captou <US$10M | deepgram.com/startup-program | 🔎 |
 | **Nimble** | for Startups (novo, 03/12/2026) | até US$20k em APIs de busca e dados da web, em 3 etapas (US$2,5k na aprovação, +US$7,5k com o 1º fluxo no ar, +até US$10k) | **aceita bootstrapped**; aplicação de ~2 min | nimbleway.com/startups | 🔎 |
-| **Runware** | Startup Program, tier Starter (novo) | até US$1.000 em inferência de imagem/vídeo, sem expirar | bootstrapped ou pré-seed, produto funcionando | runware.ai/grant-program | 🔎 |
-| PyAI | for Startups (novo) | US$5k a 100k em voz com IA por 12 meses | site no ar, captou <US$10M, <7 anos; aceita empresa sem investidor | pyai.com/startups | ⚠️ |
+| **Runware** | Startup Program, tier Starter (novo) | até US$1.000 em inferência de imagem/vídeo, sem expirar | bootstrapped ou pré-seed, produto funcionando; sem depósito, degraus de US$100, resposta em ~1 semana | runware.ai/startup-program | 🔎 |
+| **Telnyx** | Startups (novo na lista) | US$20k em voz com IA (STT/TTS/LLM) por 6 meses + suporte | agente de voz no centro do produto, protótipo; captou US$500k+ **ou** tem receita com usuários | telnyx.com/startups | 🔎 |
+| PyAI | for Startups (novo) | US$5k a 100k em voz com IA por 12 meses (tiers 5k/20k/50k/100k; usar em até 6 meses; só agregadores) | site no ar, captou <US$10M, <7 anos; aceita empresa sem investidor | pyai.com/startups | ⚠️ |
 | **OpenRouter** | for Startups (novo) | US$3k–5k + taxa zerada por 12 meses | produto "AI-native", site + e-mail corporativo, gasto <US$500 no OpenRouter | openrouter.ai/startups | 🔎 |
 | **Zoom** | AI Launchpad (novo, 10/11/2026) | US$5k / US$50k / até US$150k em APIs de voz e IA conversacional | produto com voz/IA conversacional no centro; seleção contínua | zoom.ai/ai-launchpad | 🔎 |
 | **LiveKit** | Startups (novo) | US$6k em LiveKit Cloud + inferência | cliente novo, produto de voz ou vídeo | livekit.com/startups | 🔎 |

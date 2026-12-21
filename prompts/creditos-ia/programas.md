@@ -1,4 +1,4 @@
-# Programas de créditos de IA e nuvem (atualizado em 14/12/2026)
+# Programas de créditos de IA e nuvem (atualizado em 21/12/2026)
 
 > Para todos os outros benefícios (ferramentas para estudante, outros provedores de IA, SaaS e programas brasileiros), veja [varredura-completa.md](varredura-completa.md).
 
@@ -18,7 +18,7 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 | 3 | Gemini API, nível grátis (AI Studio) | Grátis, limites baixos; modelos Flash | Conta Google; dados podem ser usados pelo Google | API Gemini | aistudio.google.com 🔎 |
 | 4 | Azure free account | US$200 / 30 dias | Cartão de crédito | Qualquer serviço da Microsoft fora da lista grátis (Azure OpenAI provavelmente incluída, mas sem texto oficial explícito). **Claude vetado** em free trial | azure.microsoft.com/free ✅ |
 | 5 | NVIDIA Developer Program / NIM API | **Acesso grátis e ilimitado para prototipagem** (sem crédito numerado); produção exige licença | Só cadastro | Modelos abertos via NIM | developer.nvidia.com/nim ✅ |
-| 6 | Vercel AI Gateway (free tier) | US$5 a cada 30 dias | Conta Vercel (perde o grátis se comprar créditos) | 109 modelos (GPT-5, Gemini Flash, Llama, Mistral, Qwen…). **Nenhum modelo Claude**. Até 31/12/2026, alguns modelos extras de graça (Fish Audio S3 Pro, Transcribe 2 Pro; Flint v1.1 sem data de fim) | vercel.com/ai-gateway/models ✅ |
+| 6 | Vercel AI Gateway (free tier) | US$5 a cada 30 dias | Conta Vercel (perde o grátis se comprar créditos) | 109 modelos (GPT-5, Gemini Flash, Llama, Mistral, Qwen…). **Nenhum modelo Claude**. Até 31/12/2026, alguns modelos extras de graça (Fish Audio S3 Pro, Transcribe 2 Pro; Flint v1.1 e langchain/raven-1 sem data de fim). Pago: Token Pass US$5/mês (até US$100 em modelos abertos) ou Plus US$20/mês (até US$200) | vercel.com/ai-gateway/models ✅ |
 | 7 | v0 Free | US$5/mês + 7 msgs/dia | Conta Vercel | v0 | v0.app/pricing ⚠️ |
 | 8 | Anthropic, créditos de conta nova | ⚠️ provavelmente não existe mais: a ajuda oficial manda adicionar saldo pago | — | API Claude | support.claude.com/en/articles/8114531 ✅ |
 
@@ -30,10 +30,11 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 | Mantenedor OSS | Codex for Open Source (OpenAI) | 6 meses de ChatGPT Pro com Codex + créditos do Codex Open Source Fund (US$1M) | developers.openai.com/community/codex-for-oss ✅ |
 | Líder de comunidade que usa Claude | Claude Community Ambassadors | créditos mensais de API (valor não publicado) | claude.com/community/ambassadors ✅ |
 | Pesquisador (qualquer um) | Anthropic AI for Science | **até US$50k em API por projeto** | anthropic.com/news/expanding-support-for-scientists ✅ |
+| Pesquisador de instituição acadêmica/sem fins lucrativos | **Claude Conjectures** (novo, 17/12) | US$120 mil em dinheiro + US$100 mil em créditos Claude por projeto, para "conjectures" de biologia do catálogo; precisa Claude Team/Enterprise (Team for Scientists vale) e aval da instituição; sem prazo, análise a partir de jan/2027 | anthropic.com/conjectures ✅ |
 | Pesquisador | OpenAI Researcher Access | até US$1.000 em API / 12 meses; **próxima rodada de análise em dezembro** | openai.com/form/researcher-access-program ✅ |
 | Pesquisador acadêmico | **ChatGPT for Academic Researchers** (novo) | ChatGPT Plus grátis por até 12 meses para o pesquisador + 2 colaboradores; 50 mil bolsas, **por ordem de chegada, aberto desde 23/11/2026**; não inclui API | chatgpt.com/academic-researchers/apply ✅ |
 | PI (líder de grupo de pesquisa) | Claude Team for Scientists | assento Standard grátis por 12 meses | claude.com/programs/team-plan-for-scientists ✅ |
-| Recém-formado (membro do dearCC) | Vercel + New Work Foundation (novo, 08/12) | parte de US$200 mil em tokens do AI Gateway (inclui Claude, GPT, Gemini) + US$100 mil em v0; valor por pessoa e países aceitos não publicados | ai.dearcc.org 🔎 |
+| Recém-formado nos EUA | Vercel + New Work Foundation / dearCC (08/12) | US$25 por pessoa aprovada em tokens do AI Gateway; exige morar nos EUA, 18+, formado em 2022 ou depois. **Não serve para quem está no Brasil** | ai.dearcc.org ⚠️ |
 | Professor/pesquisador | Google Cloud for Education | US$100/professor, US$50/aluno; pesquisa US$5k | cloud.google.com/edu ✅ |
 | Estudante | Azure for Students | US$100 / 12 meses, **sem cartão** | azure.microsoft.com/free/students ✅ |
 | Estudante universitário (18+) | Google AI Plus | 12 meses (app, não API); resgate até 31/12/2026; depois R$24,99/mês | one.google.com/ai-student 🔎 |
@@ -86,7 +87,7 @@ Lista de partida para o [prompt adaptado](prompt-adaptado.md). Os valores mudam 
 - **Google Cloud trial:** para contas criadas desde 16/11/2026, **não serve para IA** ✅.
 - **Vercel AI Gateway grátis:** não inclui Claude ✅.
 - **Créditos de assinante (Claude Max/ChatGPT Pro):** são para a API, **não** para Claude Code ou Codex.
-- **Nível grátis do Gemini:** seus dados podem ser usados para treinar; não envie nada sensível. O preço **pago** do Gemini 3.6 Flash dobra em 01/01/2027 (US$0,75 → US$1,50 por milhão de tokens de entrada) 🔎.
+- **Nível grátis do Gemini:** seus dados podem ser usados para treinar; não envie nada sensível. O preço **pago** do Gemini Flash sobe em 01/01/2027 (fontes divergem entre 3.6 e 3.8 Flash; confira na página oficial) ⚠️.
 - Nunca cadastre cartão "só para testar" sem configurar **alerta de orçamento** na conta. O plano Paid da AWS aceita limite de gasto a partir de US$20.
 
 ## Pendências de verificação
