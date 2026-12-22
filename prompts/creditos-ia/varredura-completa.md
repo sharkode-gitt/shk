@@ -121,7 +121,7 @@ de IA no Brasil com data confirmada até fevereiro. (O Cosmo Hacks é só para e
 
 | Provedor | Programa | Valor | Requisito | Link | Conf. |
 |---|---|---|---|---|---|
-| **ElevenLabs** | Startup Grants | **33M caracteres/12 meses (>US$5.500)** | <25 funcionários, qualquer país; logo + link no site por 12 meses | elevenlabs.io/startup-grants | 🔎 |
+| **ElevenLabs** | Startup Grants | **33M caracteres/12 meses (>US$5.500)** | <25 funcionários, qualquer país, e-mail corporativo, produto de longo prazo com monetização (nada para menores de 18); **exclui agências, consultorias e PMEs** que não sejam startup; resposta em até 1 semana; fluxo contínuo | elevenlabs.io/startup-grants | ✅ |
 | **Baseten** | Startup Program | até US$25k + US$2,5k (6 meses) | IA no centro do produto, cliente novo | baseten.co/startup-program | 🔎 |
 | **Deepgram** | Startup Program | a partir de US$1k (até US$100k), expira em 12 meses | captou <US$10M | deepgram.com/startup-program | 🔎 |
 | **Nimble** | for Startups (novo, 03/12/2026) | até US$20k em APIs de busca e dados da web, em 3 etapas (US$2,5k na aprovação, +US$7,5k com o 1º fluxo no ar, +até US$10k) | **aceita bootstrapped**; aplicação de ~2 min | nimbleway.com/startups | 🔎 |
@@ -169,7 +169,7 @@ A tabela está ordenada pela chance real de uma empresa de 2022 que presta servi
 
 ### Excluem agências (não perder tempo, a menos que haja produto próprio)
 
-Cloudflare for Startups (US$10k), DigitalOcean Startups, MongoDB for Startups, Miro, **Make** (exclui
+Cloudflare for Startups (US$10k), DigitalOcean Startups, MongoDB for Startups, Miro, **ElevenLabs Grants** ✅, **Make** (exclui
 "automação com IA" pelo nome). **PostHog, Segment e Sentry:** só empresas com menos de 2 anos.
 
 ### Exigem investidor ou aceleradora parceira
