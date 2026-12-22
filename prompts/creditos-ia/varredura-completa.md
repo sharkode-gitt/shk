@@ -189,7 +189,7 @@ Segment ⚠️, Supabase direto ⚠️. **Stripe Atlas** dá mais de US$50k em p
 | **Sebrae + Embrapii** | P&D com até 90% coberto (pago via Unidade Embrapii) | R$116 mi no total | fluxo contínuo (confirmar) | embrapii.org.br | 🔎 |
 | **Tecnova IV** (MCTI/Finep) | subvenção não reembolsável | R$588,5 mi no total (com contrapartidas estaduais) | nenhum estado abriu ainda (em 30/11); RN prevê mais de R$8 mi em 2027 | finep.gov.br + FAP do estado | 🔎/⚠️ |
 | **Sebrae Startups** (plataforma) | cadastro grátis dá acesso ao clube de benefícios (AWS, Google Cloud, Microsoft, Notion, HubSpot…), em níveis bronze, prata e ouro | mais de R$250 mil em ofertas | contínuo; critério de nível não publicado | programas.sebraestartups.com.br | 🔎 |
-| FAPEMIG 018/2026 HubMG Gov | inovação aberta para o setor público de MG, contrapartida de 10% | R$20 mi no total, até R$2 mi por projeto | prorrogado: projeto no Everest até 23/12/2026 | fapemig.br | 🔎 |
+| FAPEMIG 018/2026 HubMG Gov | inovação aberta para o setor público de MG, contrapartida de 10% | R$20 mi no total, até R$2 mi por projeto | prorrogado de novo: prévia por e-mail até 21/12/2026; projeto no Everest até 18/01/2027 (fontes divergem ⚠️) | fapemig.br | 🔎 |
 | FAPES Nova Economia Capixaba | subvenção | R$500 mil a R$3 mi | fluxo contínuo; só ES | sigfapes.es.gov.br | 🔎 |
 | FAPESP PIPE Tecnologias Educacionais | subvenção | até R$500 mil por projeto (R$25 mi no total) | proposta completa até 13/01/2027 (pré-proposta fechou em 12/11) | agencia.fapesp.br | 🔎 |
 | **Sebrae Scale IA** | créditos AWS + NVIDIA + apoio do CEIA/UFG, para startups de IA voltadas a PMEs | não divulgado | edição 2026 terminou (mai–out); acompanhar a de 2027 | agenciasebrae.com.br | 🔎 |
